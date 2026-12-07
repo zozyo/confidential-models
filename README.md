@@ -97,6 +97,7 @@ A pull request's summary lists the compose hash of every CVM before and after th
   `measurements.json` records, per image, the repository, workflow, ref and commit of a verified build
   attestation, or `null`. The DeepSeek workload pins tag-attested builds of SGLang, Phala Inference Guard,
   CVM Log Collector and dstack-ingress. HAProxy and Alloy use third-party image digests.
-  The DeepSeek V4.1 Flash 1017 engine release `sglang-v1.0.0-phala-deepseek-v4.1-tp2-r3` is based on upstream
-  SGLang `v1.0.0`. Its tag workflow signed the image digest qualified on two confidential B300 GPUs.
-  [Engine release](https://github.com/Phala-Network/sglang/releases/tag/sglang-v1.0.0-phala-deepseek-v4.1-tp2-r3) · [Signed image build](https://github.com/Phala-Network/sglang/actions/runs/47529139991)
+  The DeepSeek V4.1 Flash 1017 engine release `sglang-v1.0.0-phala-deepseek-v4.1-tp2-r6` is based on upstream
+  SGLang `v1.0.0` and includes the legacy Triton LoRA decode-metadata reuse fix. The workload serves with
+  `--lora-backend triton`.
+  [Engine release](https://github.com/Phala-Network/sglang/releases/tag/sglang-v1.0.0-phala-deepseek-v4.1-tp2-r6) · [LoRA fix](https://github.com/Phala-Network/sglang/pull/144) · [Signed image build](https://github.com/Phala-Network/sglang/actions/runs/47846344566/attempts/2)
